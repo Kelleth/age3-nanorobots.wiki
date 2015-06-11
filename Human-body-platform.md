@@ -1,1 +1,1 @@
-Documentation of human body platform project.
+Dokumentacja do projektu "Human body platform".
