@@ -12,6 +12,7 @@
 Poniżej widzimy przykładową configurację platformy, gdzie liczba agentów w krwioobiegu wynosi 1000000, zaś liczba agentów w tkankach ludzkich jest równa 1000
 
 `
+
 configuration {
 
 		agent {
@@ -30,4 +31,5 @@ configuration {
 			}
 		}
 }
+
 `
