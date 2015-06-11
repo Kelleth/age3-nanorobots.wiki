@@ -1,1 +1,0 @@
-Dokumentacja do projektu "Human body platform".
