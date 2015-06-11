@@ -1,6 +1,8 @@
-MILIONY AGENTÓW
-Wstęp / opis problemu
+### MILIONY AGENTÓW ###
 
+
+
+    1. Wstęp / opis problemu
 Celem projektu jest stworzenia systemu wieloagentowego zapewniającego dobrą komunikację między milionami agentów, przy założeniu, że istnieje tylko kilka rodzajów małych agentów niewiele różniących się między sobą pod względem funkcjonalnym poruszających się w krwioobiegu organizmu. System ma za zadanie wspierać równoległe działanie takich agentów.
 
 Wyróżniamy trzy rodzaje agentów:
