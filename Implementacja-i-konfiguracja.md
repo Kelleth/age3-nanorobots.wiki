@@ -1,0 +1,33 @@
+**Krótki opis implementacji**
+
+* W naszej platformie zostały stworzone 3 rodzaje agentów komunikujących się ze sobą.
+* Dane są przekazywane między agentami za pomocą specjalnie do tego przeznaczonych buforów na dane.
+* Rozmieszczeniem buforów oraz poźniejszym informowaniem agenów z krwioobiegu o ich położeniu zajmuje się platforma
+* dane gromadzone przez agentów z tkanek są umieszczane w licznych buforach, skąd są następnie zczytywane przez agentów z krwioobiegu.
+* dane pozyskane przez agentów z krwioobiegu są przekazywane do jednego zbiorczego bufora na dane, z którego z kolei dane odczytuje agent odpowiedzialny za agregowanie danych od agentow z kwioobiegu
+* położenie agentów, buforów oraz trasa po której poruszają się agenci z krwioobiegu - wszystko to jest usytuowane na osi [0, y] gdzie jedynie współrzędna y się zmienia.
+
+**Konfiguracja platformy**
+
+Poniżej widzimy przykładową configurację platformy, gdzie liczba agentów w krwioobiegu wynosi 1000000, zaś liczba agentów w tkankach ludzkich jest równa 1000
+
+`
+configuration {
+
+		agent {
+			agentClass = pl.edu.agh.toik.human.body.DataSummaryAgent
+		}
+
+		repeat(1000000) { index ->
+			agent {
+				agentClass = pl.edu.agh.toik.human.body.BloodstreamAgent
+			}
+		}
+
+		repeat(1000) { index ->
+			agent {
+				agentClass = pl.edu.agh.toik.human.body.HumanTissueAgent
+			}
+		}
+}
+`
